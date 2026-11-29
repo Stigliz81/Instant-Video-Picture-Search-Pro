@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
   "published": true,
-  "version": "1.0.18",
-  "release_url": "https://github.com/stigliz81/Instant-Video-Picture-Search-Pro/releases/tag/v1.0.18",
-  "notes": "Deutsch\nAutomatische Laufwerks- und Indexzuordnung beim Start, Suchprofile und erweiterte Suchsyntax, globale Sortierung und weitere Ergebnisseiten, Datenbanksicherung und Wiederherstellung sowie gespeicherte Fenstergröße und -position.\n\nEnglish\nAutomatic drive and index matching at startup, search profiles and advanced search syntax, sorting and paging across direct matches, database backup and restore, and saved window size and position.",
-  "zip_sha256": "8f2495c6d392fbf20a014cd12542f26ffddc241b43d69bbfe043b715b45a205b",
+  "version": "1.0.20",
+  "release_url": "https://github.com/stigliz81/Instant-Video-Picture-Search-Pro/releases/tag/v1.0.20",
+  "notes": "Deutsch\nLive-Suche: Tippen, Löschen und Einfügen lösen nur bei tatsächlicher Eingabeänderung eine Suche aus. Cursorbewegungen, Markieren und andere reine Navigation behalten Ergebnisseite und Sortierung. Überholte Suchaufträge und bereits vorgemerkte Ergebnisaktualisierungen werden früh verworfen. Trefferliste: Identische Ergebnisse behalten Zeilen, Auswahl und Scrollposition. Geänderte große Trefferseiten werden in kleinen Abschnitten aufgebaut. Vorherige Treffer sind während der Suche gekennzeichnet. Suchsyntax, Filter, globale Sortierung, Seitennavigation, SQL-Suchregeln, Datenbankschema und Journalmodus bleiben erhalten. Laufwerke: Bewusste Auswahländerungen werden dauerhaft gespeichert. Im sicheren Start und bei der Zehn-Sekunden-Prüfung kehren eindeutig bestätigte Laufwerke zurück. Verspätete oder vorübergehend fehlende Laufwerke bleiben gespeichert. Manuelle Änderungen haben Vorrang. Bestätigte Identitäten und Offline-Bestände bleiben berücksichtigt. Stabilität und Sprache: Frühes Beenden während der Initialisierung behandelt ausstehende GUI-Aufgaben sicherer. Die englische Oberfläche zeigt unter anderem Back, Filename und Save. Programm-Icon: Eigenständig gezeichnetes rotes Symbol mit hochauflösender Grafik und neun Windows-ICO-Größen. Das Motiv bleibt bei kleinen Größen klar und wird für EXE, Fenster, Taskleiste und Infobereich verwendet. Die Laufwerks-, Stabilitäts-, Sprach- und Icon-Änderungen entstanden im privaten Entwicklungsstand 1.0.19 und sind erstmals öffentlich in 1.0.20 enthalten.\n\nEnglish\nLive search: Typing, deleting and pasting trigger a search only when the input changes. Moving the cursor, selecting text and other navigation preserve the results page and sort order. Superseded searches and queued result updates are discarded early. Results table: Identical results preserve rows, selection and scroll position. Large changed result pages render in batches. Previous results are labelled while searching. Search syntax, filters, global sorting, paging, SQL search rules, database schema and journal mode remain unchanged. Drives: Deliberate selection changes are saved persistently. Unambiguously confirmed drives are restored in Safe Start and during the ten-second check. Late or temporarily unavailable drives remain saved. Manual choices take priority. Confirmed identities and offline collections remain supported. Stability and language: Early exit during initialization handles pending GUI tasks more safely. English labels now include Back, Filename and Save. Program icon: Original red icon with high-resolution artwork and nine Windows ICO sizes. The design remains clear at small sizes and is used for the executable, window, taskbar and notification area. The drive, stability, language and icon changes were developed in private build 1.0.19 and are first available publicly in 1.0.20.",
+  "zip_sha256": "9f79dcb863d5255760116fdc8ad34f32d5b483adec69d79d76461b45f4b63481",
   "assets": {
     "portable": {
-      "name": "Instant-Video-Picture-Search-Pro-v1.0.18-Portable.zip",
-      "bytes": 31147858,
-      "sha256": "8f2495c6d392fbf20a014cd12542f26ffddc241b43d69bbfe043b715b45a205b",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.18/Instant-Video-Picture-Search-Pro-v1.0.18-Portable.zip"
+      "name": "Instant-Video-Picture-Search-Pro-v1.0.20-Portable.zip",
+      "bytes": 32012146,
+      "sha256": "9f79dcb863d5255760116fdc8ad34f32d5b483adec69d79d76461b45f4b63481",
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.20/Instant-Video-Picture-Search-Pro-v1.0.20-Portable.zip"
     },
     "ffprobe_sources": {
-      "name": "Instant-Video-Picture-Search-Pro-v1.0.18-FFprobe-Sources.zip",
+      "name": "Instant-Video-Picture-Search-Pro-v1.0.20-FFprobe-Sources.zip",
       "bytes": 11195675,
       "sha256": "fff5571d0b05b6f3064ac6f6a624fe66a709889addae6ee85c60528cede37016",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.18/Instant-Video-Picture-Search-Pro-v1.0.18-FFprobe-Sources.zip"
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.20/Instant-Video-Picture-Search-Pro-v1.0.20-FFprobe-Sources.zip"
     },
     "checksums": {
       "name": "SHA256SUMS.txt",
       "bytes": 247,
-      "sha256": "18fd802301d97bf739ecd948296daaf23d9cf2a72003a0cce0bfe9fe32d0fe2d",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.18/SHA256SUMS.txt"
+      "sha256": "4581ef1cc52605524051de1289630c08c218513d8822b56599be2f4eb008581e",
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.20/SHA256SUMS.txt"
     }
   }
 }
