@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
   "published": true,
-  "version": "1.0.20",
-  "release_url": "https://github.com/stigliz81/Instant-Video-Picture-Search-Pro/releases/tag/v1.0.20",
-  "notes": "Deutsch\nLive-Suche: Tippen, Löschen und Einfügen lösen nur bei tatsächlicher Eingabeänderung eine Suche aus. Cursorbewegungen, Markieren und andere reine Navigation behalten Ergebnisseite und Sortierung. Überholte Suchaufträge und bereits vorgemerkte Ergebnisaktualisierungen werden früh verworfen. Trefferliste: Identische Ergebnisse behalten Zeilen, Auswahl und Scrollposition. Geänderte große Trefferseiten werden in kleinen Abschnitten aufgebaut. Vorherige Treffer sind während der Suche gekennzeichnet. Suchsyntax, Filter, globale Sortierung, Seitennavigation, SQL-Suchregeln, Datenbankschema und Journalmodus bleiben erhalten. Laufwerke: Bewusste Auswahländerungen werden dauerhaft gespeichert. Im sicheren Start und bei der Zehn-Sekunden-Prüfung kehren eindeutig bestätigte Laufwerke zurück. Verspätete oder vorübergehend fehlende Laufwerke bleiben gespeichert. Manuelle Änderungen haben Vorrang. Bestätigte Identitäten und Offline-Bestände bleiben berücksichtigt. Stabilität und Sprache: Frühes Beenden während der Initialisierung behandelt ausstehende GUI-Aufgaben sicherer. Die englische Oberfläche zeigt unter anderem Back, Filename und Save. Programm-Icon: Eigenständig gezeichnetes rotes Symbol mit hochauflösender Grafik und neun Windows-ICO-Größen. Das Motiv bleibt bei kleinen Größen klar und wird für EXE, Fenster, Taskleiste und Infobereich verwendet. Die Laufwerks-, Stabilitäts-, Sprach- und Icon-Änderungen entstanden im privaten Entwicklungsstand 1.0.19 und sind erstmals öffentlich in 1.0.20 enthalten.\n\nEnglish\nLive search: Typing, deleting and pasting trigger a search only when the input changes. Moving the cursor, selecting text and other navigation preserve the results page and sort order. Superseded searches and queued result updates are discarded early. Results table: Identical results preserve rows, selection and scroll position. Large changed result pages render in batches. Previous results are labelled while searching. Search syntax, filters, global sorting, paging, SQL search rules, database schema and journal mode remain unchanged. Drives: Deliberate selection changes are saved persistently. Unambiguously confirmed drives are restored in Safe Start and during the ten-second check. Late or temporarily unavailable drives remain saved. Manual choices take priority. Confirmed identities and offline collections remain supported. Stability and language: Early exit during initialization handles pending GUI tasks more safely. English labels now include Back, Filename and Save. Program icon: Original red icon with high-resolution artwork and nine Windows ICO sizes. The design remains clear at small sizes and is used for the executable, window, taskbar and notification area. The drive, stability, language and icon changes were developed in private build 1.0.19 and are first available publicly in 1.0.20.",
-  "zip_sha256": "9f79dcb863d5255760116fdc8ad34f32d5b483adec69d79d76461b45f4b63481",
+  "version": "1.0.22",
+  "release_url": "https://github.com/stigliz81/Instant-Video-Picture-Search-Pro/releases/tag/v1.0.22",
+  "notes": "Deutsch\nDie Hauptleiste bündelt die Indexverwaltung in vier Aktionen. Startpflege, Intervallpflege und erweiterte Wartung sind im Menü Index zusammengefasst. Häkchen zeigen aktive Menüoptionen deutlicher an. Index aktualisieren gleicht die ausgewählten verbundenen Laufwerke direkt und vollständig ab. Gespeicherte Ordnerziele lassen sich separat mit Vorschau aktualisieren. Der Abgleich ergänzt neue Einträge, aktualisiert geänderte Dateien und entfernt sicher bestätigte veraltete Indexeinträge. Die Suchergebnisse werden anschließend automatisch aktualisiert. Gespeicherte Offline-Bestände bleiben erhalten. Start- und Intervallpflege nutzen denselben Indexabgleich für bestätigte erreichbare Ziele. Gespeicherte Indexierungsziele können den Umfang der regelmäßigen Pflege begrenzen. Status und Fehlermeldungen zeigen übersprungene oder nicht erreichbare Ziele verständlicher an. Die wichtigsten Index-Tooltips erklären den jeweiligen Umfang.\n\nEnglish\nThe toolbar groups index management into four actions. The Index menu brings together startup maintenance, periodic maintenance and advanced tools. Check marks make active options easier to spot. Update index reconciles the selected connected drives directly and in full. Saved folder targets can be updated separately with a preview. Reconciliation adds new entries, updates changed files and removes confirmed stale entries from the index. Search results refresh automatically afterward. Saved offline indexes are preserved. Startup and periodic maintenance use the same reconciliation for confirmed accessible targets. Saved indexing targets can limit the scope of periodic maintenance. Status and error messages identify skipped or inaccessible targets more clearly. The main indexing tooltips explain the scope of each action.",
+  "zip_sha256": "8af6d0d3e78639fc222bf235c4db1f648f48b5ee75ad581442d0253669f98afe",
   "assets": {
     "portable": {
-      "name": "Instant-Video-Picture-Search-Pro-v1.0.20-Portable.zip",
-      "bytes": 32012146,
-      "sha256": "9f79dcb863d5255760116fdc8ad34f32d5b483adec69d79d76461b45f4b63481",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.20/Instant-Video-Picture-Search-Pro-v1.0.20-Portable.zip"
+      "name": "Instant-Video-Picture-Search-Pro-v1.0.22-Portable.zip",
+      "bytes": 32047151,
+      "sha256": "8af6d0d3e78639fc222bf235c4db1f648f48b5ee75ad581442d0253669f98afe",
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.22/Instant-Video-Picture-Search-Pro-v1.0.22-Portable.zip"
     },
     "ffprobe_sources": {
-      "name": "Instant-Video-Picture-Search-Pro-v1.0.20-FFprobe-Sources.zip",
+      "name": "Instant-Video-Picture-Search-Pro-v1.0.22-FFprobe-Sources.zip",
       "bytes": 11195675,
       "sha256": "fff5571d0b05b6f3064ac6f6a624fe66a709889addae6ee85c60528cede37016",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.20/Instant-Video-Picture-Search-Pro-v1.0.20-FFprobe-Sources.zip"
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.22/Instant-Video-Picture-Search-Pro-v1.0.22-FFprobe-Sources.zip"
     },
     "checksums": {
       "name": "SHA256SUMS.txt",
       "bytes": 247,
-      "sha256": "4581ef1cc52605524051de1289630c08c218513d8822b56599be2f4eb008581e",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.20/SHA256SUMS.txt"
+      "sha256": "0f9ecbb27cf6414d1b177fdc4045b0bac533eea46cd0a6f430e1277551fa9e4f",
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.22/SHA256SUMS.txt"
     }
   }
 }
