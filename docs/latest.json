@@ -1,28 +1,29 @@
 {
   "schema_version": 1,
   "published": true,
-  "version": "1.0.22",
-  "release_url": "https://github.com/stigliz81/Instant-Video-Picture-Search-Pro/releases/tag/v1.0.22",
-  "notes": "Deutsch\nDie Hauptleiste bündelt die Indexverwaltung in vier Aktionen. Startpflege, Intervallpflege und erweiterte Wartung sind im Menü Index zusammengefasst. Häkchen zeigen aktive Menüoptionen deutlicher an. Index aktualisieren gleicht die ausgewählten verbundenen Laufwerke direkt und vollständig ab. Gespeicherte Ordnerziele lassen sich separat mit Vorschau aktualisieren. Der Abgleich ergänzt neue Einträge, aktualisiert geänderte Dateien und entfernt sicher bestätigte veraltete Indexeinträge. Die Suchergebnisse werden anschließend automatisch aktualisiert. Gespeicherte Offline-Bestände bleiben erhalten. Start- und Intervallpflege nutzen denselben Indexabgleich für bestätigte erreichbare Ziele. Gespeicherte Indexierungsziele können den Umfang der regelmäßigen Pflege begrenzen. Status und Fehlermeldungen zeigen übersprungene oder nicht erreichbare Ziele verständlicher an. Die wichtigsten Index-Tooltips erklären den jeweiligen Umfang.\n\nEnglish\nThe toolbar groups index management into four actions. The Index menu brings together startup maintenance, periodic maintenance and advanced tools. Check marks make active options easier to spot. Update index reconciles the selected connected drives directly and in full. Saved folder targets can be updated separately with a preview. Reconciliation adds new entries, updates changed files and removes confirmed stale entries from the index. Search results refresh automatically afterward. Saved offline indexes are preserved. Startup and periodic maintenance use the same reconciliation for confirmed accessible targets. Saved indexing targets can limit the scope of periodic maintenance. Status and error messages identify skipped or inaccessible targets more clearly. The main indexing tooltips explain the scope of each action.",
-  "zip_sha256": "8af6d0d3e78639fc222bf235c4db1f648f48b5ee75ad581442d0253669f98afe",
+  "version": "1.0.29",
+  "release_url": "https://github.com/stigliz81/Instant-Video-Picture-Search-Pro/releases/tag/v1.0.29",
+  "notes": "Deutsch\nDie Auswahl gespeicherter Laufwerke wird beim Start anhand der Indexkennungen wiederhergestellt, auch im sicheren Start. Die Laufwerksbuttons zeigen die Zahl indexierter Dateien. Dateinamen und Pfade werden mit konsistenter Unicode-Kleinschreibung durchsucht. Beim Umbenennen werden Suchpfad, Endung und Index gezielt aktualisiert. Die Videolängensuche arbeitet auch oberhalb einer Stunde sekundengenau. Ungültige Medienfilter werden markiert, wirksame Filter zusammengefasst. Dateizählung und Ordnerkontext benötigen weniger Datenbankarbeit. Nach einer Änderung des Indexes beginnt ein veralteter Trefferblock wieder am Anfang der Suche. Suchleiste, Filterhinweise, Laufwerksauswahl und Ergebnistabelle nutzen den Platz besser. Die deutsche und englische Hilfe erklärt die aktuellen Filterregeln.\n\nEnglish\nStartup restores selected saved drives by their index identities, including in recovery mode. Drive buttons show indexed file counts. Search uses consistent Unicode lowercasing for file names and paths. Renaming updates the search path, extension and index. Video duration search remains accurate to the second above one hour. Invalid media filters are marked and active filters are summarized. File counts and folder context need less database work. When an index change makes a results bookmark stale, navigation resumes at the first results block. The search bar, filter notices, drive selection and results table make better use of space. The German and English help explain the current filter behavior.",
+  "zip_sha256": "c12d2c6152835b7c6b9ea28e602e83d59a42eb58ab9f2c82c42af8c807b45f93",
   "assets": {
     "portable": {
-      "name": "Instant-Video-Picture-Search-Pro-v1.0.22-Portable.zip",
-      "bytes": 32047151,
-      "sha256": "8af6d0d3e78639fc222bf235c4db1f648f48b5ee75ad581442d0253669f98afe",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.22/Instant-Video-Picture-Search-Pro-v1.0.22-Portable.zip"
+      "name": "Instant-Video-Picture-Search-Pro-v1.0.29-Portable.zip",
+      "bytes": 32370355,
+      "sha256": "c12d2c6152835b7c6b9ea28e602e83d59a42eb58ab9f2c82c42af8c807b45f93",
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.29/Instant-Video-Picture-Search-Pro-v1.0.29-Portable.zip"
     },
     "ffprobe_sources": {
-      "name": "Instant-Video-Picture-Search-Pro-v1.0.22-FFprobe-Sources.zip",
+      "name": "Instant-Video-Picture-Search-Pro-v1.0.29-FFprobe-Sources.zip",
       "bytes": 11195675,
       "sha256": "fff5571d0b05b6f3064ac6f6a624fe66a709889addae6ee85c60528cede37016",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.22/Instant-Video-Picture-Search-Pro-v1.0.22-FFprobe-Sources.zip"
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.29/Instant-Video-Picture-Search-Pro-v1.0.29-FFprobe-Sources.zip"
     },
     "checksums": {
       "name": "SHA256SUMS.txt",
       "bytes": 247,
-      "sha256": "0f9ecbb27cf6414d1b177fdc4045b0bac533eea46cd0a6f430e1277551fa9e4f",
-      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.22/SHA256SUMS.txt"
+      "sha256": "93f1aea7599c6361b8507d67d8236f5ffdb8a5785578ba171ce3c0e81dfec456",
+      "url": "https://github.com/Stigliz81/Instant-Video-Picture-Search-Pro/releases/download/v1.0.29/SHA256SUMS.txt"
     }
-  }
+  },
+  "published_at": "2026-12-26T10:06:50Z"
 }
